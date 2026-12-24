@@ -65,7 +65,7 @@ Those two bars answer most of the questions people walk to the dock with. Is it 
 
 ## One dock, seven apps, no retyping
 
-![Map of the suite. Purchasing Manager sends orders to expect and gets back what arrived. Production Demand Desk sends sales to ship and gets back what left or returned. Accounting sends ship-to addresses and gets back what to invoice. Sales, Operations and Workflow read what happened. Maintenance, Compliance & Safety, and Continuing Education & Training come with the suite and keep to themselves.](docs/images/suite-map.png)
+![Map of the suite. Purchasing Manager sends orders to expect and gets back what arrived. Production Demand Desk sends sales to ship and gets back what left or returned. Accounting sends ship-to addresses and gets back what to invoice. Sales, Operations and Workflow read what happened. Maintenance, Compliance & Safety, and Continuing Education & Training come with the suite and keep their own records.](docs/images/suite-map.png)
 
 Shipping & Receiving is one of seven apps that share one folder on your PC. Use it with Purchasing Manager alone, or with all of them.
 
@@ -78,7 +78,7 @@ Shipping & Receiving is one of seven apps that share one folder on your PC. Use 
 | [Operations](https://github.com/bartytime4life/Operations) | Nothing. It only reads | Dock records to compare with everyone else's |
 | [Workflow](https://github.com/bartytime4life/Workflow) | Nothing. It only reads | Tasks for people, such as “Pack and ship sale” |
 
-Three more come with the suite and keep to themselves: [Maintenance](https://github.com/bartytime4life/Maintenance) for equipment and repairs, [Compliance & Safety](https://github.com/bartytime4life/compliance-safety) for incidents and inspections, and [Continuing Education & Training](https://github.com/bartytime4life/Continuing-Education-Training) for who has passed what, and when it has to be renewed.
+Three more come with the suite and keep their own records: [Maintenance](https://github.com/bartytime4life/Maintenance) for equipment and repairs, [Compliance & Safety](https://github.com/bartytime4life/compliance-safety) for incidents and inspections, and [Continuing Education & Training](https://github.com/bartytime4life/Continuing-Education-Training) for who has passed what, and when it has to be renewed.
 
 Here is one order going through all of them. The numbers are from a real run with made-up data.
 

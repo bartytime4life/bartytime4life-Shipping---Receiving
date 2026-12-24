@@ -1,8 +1,8 @@
 # The suite
 
-Shipping & Receiving belongs to a suite of ten apps for a small business that makes or sells things. Each one does one job. Seven of them share a folder and pass each other what they know. The other three keep to themselves. You can start with two and add the rest when you need them.
+Shipping & Receiving belongs to a suite of ten apps for a small business that makes or sells things. Each one does one job. Seven of them share a folder and pass each other what they know. The other three keep their own records. You can start with two and add the rest when you need them.
 
-![Map of the suite. Purchasing Manager sends orders to expect and gets back what arrived. Production Demand Desk sends sales to ship and gets back what left or returned. Accounting sends ship-to addresses and gets back what to invoice. Sales, Operations and Workflow read what happened. Maintenance, Compliance & Safety, and Continuing Education & Training come with the suite and keep to themselves.](images/suite-map.png)
+![Map of the suite. Purchasing Manager sends orders to expect and gets back what arrived. Production Demand Desk sends sales to ship and gets back what left or returned. Accounting sends ship-to addresses and gets back what to invoice. Sales, Operations and Workflow read what happened. Maintenance, Compliance & Safety, and Continuing Education & Training come with the suite and keep their own records.](images/suite-map.png)
 
 - [One order, start to finish](#one-order-start-to-finish)
 - [Connect them](#connect-them)
@@ -127,12 +127,12 @@ Under **Team**, choose who has which duty.
 
 ## Three more in the suite
 
-The installer brings these too. They keep their own records and don't use the shared folder, so there's nothing to connect. Each can also send tasks to Workflow, if you set that up as its own guide describes.
+The installer brings these too. They keep their own records and don't use the shared folder, so there's nothing to connect. If you like, each can send tasks to Workflow, and Maintenance can warn you when the person on a job isn't qualified in Training. Their own guides show how to set that up.
 
 | App | What it's for | Opens at |
 | --- | --- | --- |
 | [Maintenance](https://github.com/bartytime4life/Maintenance/blob/main/docs/README.md) | Equipment, work orders, spare parts and downtime | <http://127.0.0.1:4388> |
-| [Compliance & Safety](https://github.com/bartytime4life/compliance-safety#readme) | Incidents, hazards, inspections, and duties that come around again | <http://127.0.0.1:4410> |
+| [Compliance & Safety](https://github.com/bartytime4life/compliance-safety/blob/main/docs/README.md) | Incidents, hazards, inspections, and duties that come around again | <http://127.0.0.1:4410> |
 | [Continuing Education & Training](https://github.com/bartytime4life/Continuing-Education-Training/blob/main/docs/README.md) | Who has passed what, and when it has to be renewed | <http://127.0.0.1:4400> |
 
 At a dock, a door that won't close is a job for Maintenance. A blocked fire exit goes into Compliance & Safety. And Training knows whose lift truck evaluation is due.

@@ -105,7 +105,7 @@ const suiteMap = () => {
     <div class="base">
       <div class="card">${badge("folder", "sand")}<p><b>Every arrow is a small checked file</b> in one shared folder. No app opens another’s database.</p></div>
       <div class="card">${badge("archive", "sand")}<p><b>Central Storage Backup</b> copies every app’s records each morning and at each start.</p></div>
-      <div class="card rest">${badge("wrench", "sky")}<p><b>Three more come with the suite</b> and keep to themselves: Maintenance, Compliance &amp; Safety, and Continuing Education &amp; Training. They can send tasks to Workflow.</p></div>
+      <div class="card rest">${badge("wrench", "sky")}<p><b>Three more come with the suite</b> and keep their own records: Maintenance, Compliance &amp; Safety, and Continuing Education &amp; Training. They can send tasks to Workflow.</p></div>
     </div>`;
 };
 
