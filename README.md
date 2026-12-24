@@ -175,3 +175,6 @@ The separate macOS job drives the installed desktop Safari through Apple's WebDr
 | [Pictures](.github/pictures/README.md) and [wiki](.github/wiki/README.md) | Remaking the pictures and the wiki after a change |
 
 The files in `test/fixtures` were written by the other apps' own code and hold made-up records.
+
+
+[Ask Qwen locally with Ollama](QWEN.md)
