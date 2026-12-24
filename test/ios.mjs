@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { once } from "node:events";
-import { readFileSync } from "node:fs";
+import { mkdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { createServer } from "../server.mjs";
 import { place } from "../snapshot.mjs";
@@ -71,6 +71,7 @@ test("Simulator Safari on " + device, async (t) => {
     "returns",
     "checks",
   ];
+  let progress = "none";
   const [app] = server.listeners("request");
   server.removeListener("request", app);
   server.on("request", async (req, res) => {
@@ -87,6 +88,13 @@ test("Simulator Safari on " + device, async (t) => {
     if (req.url === "/ios-page.mjs") {
       res.writeHead(200, { "Content-Type": "text/javascript; charset=utf-8" });
       return res.end(script);
+    }
+    if (req.url === "/progress") {
+      let body = "";
+      for await (const chunk of req) body += chunk;
+      progress = new Date().toISOString() + " " + body;
+      console.log(device, progress);
+      return res.end();
     }
     if (req.url !== "/result" || req.method !== "POST") return app(req, res);
     try {
@@ -133,5 +141,21 @@ test("Simulator Safari on " + device, async (t) => {
     240000,
   );
   t.after(() => clearTimeout(timer));
-  await result.promise;
+  try {
+    await result.promise;
+  } catch (err) {
+    // The screen shows system prompts that the page can't report.
+    mkdirSync("test-results", { recursive: true });
+    try {
+      execFileSync(
+        "xcrun",
+        ["simctl", "io", udid, "screenshot", `test-results/${device}.png`],
+        { timeout: 60000 },
+      );
+    } catch (failure) {
+      console.log("No screenshot:", failure.message);
+    }
+    err.message += "; last progress: " + progress;
+    throw err;
+  }
 });
